@@ -1,1 +1,1 @@
-window.FIREBASE_CONFIG=null; // em sẽ điền cấu hình Firebase của anh vào đây
+window.FIREBASE_CONFIG={apiKey:"AIzaSyBtf9crBQxGDc9ygfzezppJdtp5eu7bgMY",authDomain:"vstep-b4.firebaseapp.com",projectId:"vstep-b4",storageBucket:"vstep-b4.firebasestorage.app",messagingSenderId:"73623933873",appId:"1:73623933873:web:21319b7e7153cdedf5e390"};
